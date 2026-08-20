@@ -1,0 +1,16 @@
+# created by virtualenv automatically
+.env
+venv/
+.venv/
+ENV/
+env/
+__pycache__/
+*.py[cod]
+*$py.class
+.vscode/
+.idea/
+*.swp
+*.swo
+*.log
+*.sqlite3
+*.db
